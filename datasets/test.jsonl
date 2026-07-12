@@ -1,0 +1,31 @@
+{"nl": "Grant never becomes active.", "tempura": "always not grant"}
+{"nl": "Generate the XNOR of A and B", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Output is A or B and C.", "tempura": "out = a or (b and c)"}
+{"nl": "Eventually either idle or busy is high.", "tempura": "eventually (idle or busy)"}
+{"nl": "Output is low only when both inputs are high", "tempura": "out = not (a and b)"}
+{"nl": "Grant eventually becomes true.", "tempura": "eventually grant"}
+{"nl": "Generate the NOR of A and B", "tempura": "out = not (a or b)"}
+{"nl": "The next value of grant equals request and enable", "tempura": "next grant = req and enable"}
+{"nl": "Error occurs when a request is not granted", "tempura": "error = req and not grant"}
+{"nl": "Every request results in a grant.", "tempura": "always (req implies grant)"}
+{"nl": "Set the output when the two inputs are unequal", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Generate the complement of the XOR of A and B", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Exactly one input is active.", "tempura": "(a and not b) or (not a and b)"}
+{"nl": "Generate the complement of A", "tempura": "out = not a"}
+{"nl": "There will be a future state where request is high.", "tempura": "eventually req"}
+{"nl": "Output is high when both inputs are equal", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Busy eventually becomes active", "tempura": "eventually busy"}
+{"nl": "An error condition eventually occurs.", "tempura": "eventually error"}
+{"nl": "Output is A and B or C.", "tempura": "out = (a and b) or c"}
+{"nl": "Output becomes true if the inputs share the same state", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Output is high when both A and B are high or C is high", "tempura": "out = (a and b) or c"}
+{"nl": "Busy eventually clears whenever reset is asserted.", "tempura": "always (reset implies eventually not busy)"}
+{"nl": "Output is high only when exactly one input is high.", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "It is always the case that a is the same as b in the next step.", "tempura": "always (a implies next b)"}
+{"nl": "Busy and idle never occur together.", "tempura": "always not(busy and idle)"}
+{"nl": "Grant becomes high one step later.", "tempura": "next grant"}
+{"nl": "Grant follows request and enable in the next cycle", "tempura": "next grant = req and enable"}
+{"nl": "Request is never high together with grant.", "tempura": "always not(req and grant)"}
+{"nl": "Every a is followed by a b.", "tempura": "always ( a implies next b)"}
+{"nl": "Globally, reset and grant are never high at the same time.", "tempura": "always not (reset and grant)"}
+{"nl": "Output is not A.", "tempura": "out = not a"}

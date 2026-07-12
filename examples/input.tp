@@ -1,0 +1,6 @@
+function controller() {
+  if (req) then
+    	grant = busy
+  else
+  	grant = idle
+}

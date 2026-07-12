@@ -1,0 +1,393 @@
+{"nl": "Reset is always low.", "tempura": "always not reset"}
+{"nl": "Next error equals current error.", "tempura": "next error = error"}
+{"nl": "It is never the case that a and b hold at the same time.", "tempura": "always (not(a and b))"}
+{"nl": "Produce the negation of A OR B", "tempura": "out = not (a or b)"}
+{"nl": "Grant always implies request", "tempura": "always (grant implies req)"}
+{"nl": "Assert output if A or B is asserted", "tempura": "out = a or b"}
+{"nl": "Output is A and either B or C.", "tempura": "out = a and (b or c)"}
+{"nl": "Grant and reset never become active together, while busy eventually becomes true.", "tempura": "always not(grant and reset) and eventually busy"}
+{"nl": "Grant never overlaps with busy.", "tempura": "always not(grant and busy)"}
+{"nl": "Output should be true whenever at least one input is low", "tempura": "out = not (a and b)"}
+{"nl": "Whenever a holds and b holds in the next step, then c holds with b.", "tempura": "always ((a and next b) implies next  c)"}
+{"nl": "Generate a high output whenever only one input is active", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Both a and b hold in every time step.", "tempura": "always (a and b)"}
+{"nl": "Generate the conjuction of A and B", "tempura": "out = a and b"}
+{"nl": "Assert the output if one input is true and the other is false", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Clock enable and reset should never overlap.", "tempura": "always not(clk_enable and reset)"}
+{"nl": "Generate NAND of A and B", "tempura": "out = not (A and B)"}
+{"nl": "At every time, either idle is high or busy is high.", "tempura": "always (idle or busy)"}
+{"nl": "Grant takes request and enable as its next value", "tempura": "next grant = req and enable"}
+{"nl": "Whenever request is high, busy is low.", "tempura": "always (req implies not busy)"}
+{"nl": "Whenever the inputs a and b are the same, the outputs c and d are the same.", "tempura": "always ((a implies b) implies (c implies d))"}
+{"nl": "If reset is high then idle is low.", "tempura": "always (reset implies not idle)"}
+{"nl": "Grant and revoke are never asserted at the same time.", "tempura": "always not(grant and revoke)"}
+{"nl": "Busy and idle never occur together, and request eventually becomes active.", "tempura": "always not(busy and idle) and eventually req"}
+{"nl": "The output becomes true if either A or B is true, but not both", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Generate output using A or B", "tempura": "out = a or b"}
+{"nl": "Output is either A and B or C and D.", "tempura": "out = (a and b) or (c and d)"}
+{"nl": "Eventually error becomes high.", "tempura": "eventually error"}
+{"nl": "The controller never keeps request and busy high together.", "tempura": "always not(req and busy)"}
+{"nl": "Request will eventually be asserted.", "tempura": "eventually req"}
+{"nl": "Signal X and signal Y are never active at the same instant.", "tempura": "always not(x and y)"}
+{"nl": "Ready and stall are mutually exclusive.", "tempura": "always not(ready and stall)"}
+{"nl": "Whenever reset is active, grant is low.", "tempura": "always (reset implies not grant)"}
+{"nl": "Grant should eventually become high", "tempura": "eventually grant"}
+{"nl": "The request signal is eventually observed.", "tempura": "eventually req"}
+{"nl": "At some point request is high.", "tempura": "eventually req"}
+{"nl": "Whenever request is asserted, busy becomes active in the next cycle.", "tempura": "always (req implies next busy)"}
+{"nl": "Each request should produce a grant.", "tempura": "always (req implies grant)"}
+{"nl": "Eventually A and B are simultaneously true.", "tempura": "eventually (a and b)"}
+{"nl": "Busy eventually becomes low.", "tempura": "eventually not busy"}
+{"nl": "Grant is guaranteed to occur eventually.", "tempura": "eventually grant"}
+{"nl": "Grant is eventually asserted, and busy is never active with idle.", "tempura": "eventually grant and always not(busy and idle)"}
+{"nl": "Output is the inverse of A", "tempura": "out = not a"}
+{"nl": "Output is true when inputs differ.", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Busy is never asserted together with idle, and reset eventually clears.", "tempura": "always not(busy and idle) and eventually not reset"}
+{"nl": "Busy never overlaps idle, and grant eventually follows request.", "tempura": "always not(busy and idle) and always (req implies eventually grant)"}
+{"nl": "Output equals A or B", "tempura": "out = a or b"}
+{"nl": "Request and grant are never high simultaneously.", "tempura": "always not(req and grant)"}
+{"nl": "Grant becomes active in the next cycle whenever request is true.", "tempura": "always (req implies next grant)"}
+{"nl": "Whenever request occurs, grant becomes high in the next cycle.", "tempura": "always (req implies next grant)"}
+{"nl": "Busy is asserted in the next cycle whenever enable is high.", "tempura": "always (enable implies next busy)"}
+{"nl": "not a holds at most two timestamps", "tempura": "not always (not (a and next a))"}
+{"nl": "Produce a signal that indicates A and B are different", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Globally, if a request occurs then a grant happens in the next step.", "tempura": "always (req implies next grant)"}
+{"nl": "Request is eventually granted", "tempura": "eventually grant"}
+{"nl": "Grant is never asserted while busy is active.", "tempura": "always not(grant and busy)"}
+{"nl": "Eventually both reset and error become active.", "tempura": "eventually (reset and error)"}
+{"nl": "Whenever reset is high, busy is always low. (busy is low always when reset is high)", "tempura": "always (reset implies not busy)"}
+{"nl": "The next state of grant equals request and enable", "tempura": "next grant = req and enable"}
+{"nl": "The next state of busy is request", "tempura": "next busy = req"}
+{"nl": "A and B are not both true.", "tempura": "not(a and b)"}
+{"nl": "Busy and idle can never be true together.", "tempura": "always not (busy and idle)"}
+{"nl": "Whenever request is high, grant is high.", "tempura": "always (req implies grant)"}
+{"nl": "Grant and reset are never asserted at the same time.", "tempura": "always not(grant and reset)"}
+{"nl": "Invert signal A.", "tempura": "out = not a"}
+{"nl": "A and S must always hold", "tempura": "always (a and s)"}
+{"nl": "Busy is never true with reset, and error eventually becomes active.", "tempura": "always not(busy and reset) and eventually error"}
+{"nl": "Grant should always remain high", "tempura": "always grant"}
+{"nl": "Whenever a holds, b must hold in the next two steps", "tempura": "always (a implies (b or next b))"}
+{"nl": "signal either high or low always", "tempura": "always (signal or not signal)"}
+{"nl": "Grant becomes request and enable on the next clock", "tempura": "next grant = req and enable"}
+{"nl": "Whenever reset is high, busy is low in the next step", "tempura": "always (reset implies next not busy)"}
+{"nl": "Output is low when A is high.", "tempura": "out = not a"}
+{"nl": "One of the following aps will hold at all instances: a,b,c", "tempura": "always (a or b or c)"}
+{"nl": "A or B but not both.", "tempura": "(a and not b) or (not a and b)"}
+{"nl": "Produce a signal indicating equality between A and B", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Compute the complement of the disjunction of A and B", "tempura": "out = not (a or b)"}
+{"nl": "Reset is eventually deasserted.", "tempura": "eventually not reset"}
+{"nl": "Whenever request is asserted, grant becomes active in the next cycle.", "tempura": "always (req implies next grant)"}
+{"nl": "Eventually request becomes high.", "tempura": "eventually req"}
+{"nl": "Whenever request is asserted, grant is asserted.", "tempura": "always (req implies grant)"}
+{"nl": "Whenever request is inactive, grant remains low.", "tempura": "always (not req implies not grant)"}
+{"nl": "Busy becomes request in the following cycle", "tempura": "next busy = req"}
+{"nl": "It is not the case that A and B are both high.", "tempura": "not(a and b)"}
+{"nl": "Error eventually becomes active whenever timeout occurs.", "tempura": "always (timeout implies eventually error)"}
+{"nl": "Invert the result of A AND B", "tempura": "out = not (A and B)"}
+{"nl": "Eventually busy and error are both asserted.", "tempura": "eventually (busy and error)"}
+{"nl": "Error becomes true when request exists without grant", "tempura": "error = req and not grant"}
+{"nl": "Compute logical equivalence between A and B", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "a will hold at all instances.", "tempura": "always (a)"}
+{"nl": "Increment and decrement should never happen together.", "tempura": "always not(inc and dec)"}
+{"nl": "Request eventually occurs while reset is always inactive.", "tempura": "eventually req and always not reset"}
+{"nl": "The next value of busy equals request", "tempura": "next busy = req"}
+{"nl": "Eventually neither request nor grant is asserted.", "tempura": "eventually not (req or grant)"}
+{"nl": "The output is the logical OR of A and B", "tempura": "out = a or b"}
+{"nl": "Request and grant are never high at the same time.", "tempura": "always not(req and grant)"}
+{"nl": "At a later time, idle becomes false.", "tempura": "eventually not idle"}
+{"nl": "Busy eventually becomes low", "tempura": "eventually not busy"}
+{"nl": "Reset is never asserted together with busy.", "tempura": "always not(reset and busy)"}
+{"nl": "Grant becomes low in the following step.", "tempura": "next not grant"}
+{"nl": "a and b never occur at the same time but one of them holds in every time step.", "tempura": "always (not (a and b)) and always (a or b)"}
+{"nl": "Busy follows reset in the next cycle.", "tempura": "next busy = reset"}
+{"nl": "Eventually A or B becomes true.", "tempura": "eventually (a or b)"}
+{"nl": "Output is high when both inputs are true or both are false", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Ready is eventually asserted whenever initialization completes.", "tempura": "always (init_done implies eventually ready)"}
+{"nl": "Grant is always low whenever error is active.", "tempura": "always (error implies not grant)"}
+{"nl": "Grant and error never occur simultaneously.", "tempura": "always not(grant and error)"}
+{"nl": "Eventually A implies B.", "tempura": "eventually (a implies b)"}
+{"nl": "Whenever busy is inactive, idle eventually becomes active.", "tempura": "always (not busy implies eventually idle)"}
+{"nl": "Neither A nor B is true.", "tempura": "not(a or b)"}
+{"nl": "Produce the complement of A.", "tempura": "out = not a"}
+{"nl": "Output is true whenever the two inputs match.", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Whenever timeout occurs, reset becomes active in the next cycle.", "tempura": "always (timeout implies next reset)"}
+{"nl": "Every a is followed by a e.", "tempura": "always (a implies e)"}
+{"nl": "Whenever request is asserted, grant eventually becomes active.", "tempura": "always (req implies eventually grant)"}
+{"nl": "Always, if request is high then grant is low.", "tempura": "always (req implies not grant)"}
+{"nl": "Whenever a holds, b holds as well.", "tempura": "always (a implies b)"}
+{"nl": "either grant or busy always", "tempura": "always (grant or busy)"}
+{"nl": "Transmit and receive are never active together.", "tempura": "always not(tx and rx)"}
+{"nl": "Output is asserted if C is high or both A and B are high", "tempura": "out = (a and b) or c"}
+{"nl": "grant stays high forever.", "tempura": "always grant"}
+{"nl": "Request eventually occurs, and grant follows every request.", "tempura": "eventually req and always (req implies grant)"}
+{"nl": "At some future point, request is asserted.", "tempura": "eventually req"}
+{"nl": "Busy eventually becomes true, and idle is always inactive.", "tempura": "eventually busy and always not idle"}
+{"nl": "Request and error are never simultaneously active.", "tempura": "always not(req and error)"}
+{"nl": "Grant and error never overlap, and request eventually becomes true.", "tempura": "always not(grant and error) and eventually req"}
+{"nl": "Idle never coincides with reset.", "tempura": "always not(idle and reset)"}
+{"nl": "Idle and busy are mutually exclusive.", "tempura": "always not(idle and busy)"}
+{"nl": "Busy remains low forever.", "tempura": "always not busy"}
+{"nl": "Whenever A is true, B becomes true.", "tempura": "always (a implies b)"}
+{"nl": "Eventually both request and grant are high.", "tempura": "eventually (req and grant)"}
+{"nl": "Whenever a and b do not hold, c holds.", "tempura": "always (not (a and b) implies c)"}
+{"nl": "The output becomes false only if both inputs are true.", "tempura": "out = not (A and B)"}
+{"nl": "Output is low whenever A is high", "tempura": "out = not a"}
+{"nl": "One and only one input is asserted.", "tempura": "(a and not b) or (not a and b)"}
+{"nl": "A and C are never simultaneously true.", "tempura": "always not(a and c)"}
+{"nl": "Eventually both request and grant are asserted.", "tempura": "eventually (req and grant)"}
+{"nl": "Output equals A and B or C", "tempura": "out = (a and b) or c"}
+{"nl": "Grant must always be high", "tempura": "always grant"}
+{"nl": "Idle eventually becomes true.", "tempura": "eventually idle"}
+{"nl": "Whenever reset goes high, grant becomes high.", "tempura": "always (reset implies grant)"}
+{"nl": "Sooner or later request becomes high.", "tempura": "eventually req"}
+{"nl": "Whenever error occurs, the controller eventually reaches the idle state.", "tempura": "always (error implies eventually idle)"}
+{"nl": "Invert the result of A OR B", "tempura": "out = not (a or b)"}
+{"nl": "a must always hold, but if is execeeds, it allow two timestamps to recover.", "tempura": "not always (not (a and next a))"}
+{"nl": "Grant eventually becomes active while reset always stays low.", "tempura": "eventually grant and always not reset"}
+{"nl": "Reset and error are never high simultaneously.", "tempura": "always not(reset and error)"}
+{"nl": "If request is high then grant is high.", "tempura": "always (req implies grant)"}
+{"nl": "busy or idle covers all time", "tempura": "always (busy or idle)"}
+{"nl": "Busy and A are never simultaneously true.", "tempura": "always not(busy and a)"}
+{"nl": "Busy and error are never simultaneously true.", "tempura": "always not(busy and error)"}
+{"nl": "Whenever enable is active, grant eventually follows.", "tempura": "always (enable implies eventually grant)"}
+{"nl": "There exists a future state where grant is low.", "tempura": "eventually not grant"}
+{"nl": "Output equals A and B", "tempura": "out = a and b"}
+{"nl": "A or K must always be true", "tempura": "always (a or k)"}
+{"nl": "Eventually busy becomes low.", "tempura": "eventually not busy"}
+{"nl": "Grant is high in the next state.", "tempura": "next grant"}
+{"nl": "A and S eventually become true together", "tempura": "eventually (a and s)"}
+{"nl": "Busy is never active with error, and grant eventually becomes true.", "tempura": "always not(busy and error) and eventually grant"}
+{"nl": "Request never overlaps with reset.", "tempura": "always not(req and reset)"}
+{"nl": "a and b won't occur at the same time", "tempura": "always not(a and b)"}
+{"nl": "Reset eventually becomes low.", "tempura": "eventually not reset"}
+{"nl": "always if a is high then b is low ", "tempura": "always (a implies not b)"}
+{"nl": "Ready eventually becomes true whenever enable is asserted.", "tempura": "always (enable implies eventually ready)"}
+{"nl": "The output is the logical AND of A and B", "tempura": "out = a and b"}
+{"nl": "The controller eventually reports an error.", "tempura": "eventually error"}
+{"nl": "Only one signal is high.", "tempura": "(a and not b) or (not a and b)"}
+{"nl": "Busy becomes active in the next cycle whenever request is asserted.", "tempura": "always (req implies next busy)"}
+{"nl": "Generate the exclusive OR of A and B", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Output equals the OR of C and the AND of A and B", "tempura": "out = (a and b) or c"}
+{"nl": "Request and acknowledge are never asserted simultaneously.", "tempura": "always not(req and ack)"}
+{"nl": "Every request eventually results in a grant.", "tempura": "always (req implies eventually grant)"}
+{"nl": "Reset is always inactive, and busy eventually becomes active.", "tempura": "always not reset and eventually busy"}
+{"nl": "Grant follows every request.", "tempura": "always (req implies grant)"}
+{"nl": "If a holds b will hold", "tempura": "always (a implies b)"}
+{"nl": "Output should be true when A and B have the same value", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Request and idle cannot both be asserted.", "tempura": "always not(req and idle)"}
+{"nl": "Output equals not A", "tempura": "out = not a"}
+{"nl": "Grant becomes high in the following cycle.", "tempura": "next grant"}
+{"nl": "If grant becomes true, busy must be false.", "tempura": "always (grant implies not busy)"}
+{"nl": "Done becomes busy in the next cycle", "tempura": "next done = busy"}
+{"nl": "B and D never hold together.", "tempura": "always not(b and d)"}
+{"nl": "Busy takes the value of request on the next clock", "tempura": "next busy = req"}
+{"nl": "Busy follows request in the next cycle", "tempura": "next busy = req"}
+{"nl": "Eventually, grant becomes low and stays low forever.", "tempura": "always (not grant)"}
+{"nl": "Busy becomes request on the next clock", "tempura": "next busy = req"}
+{"nl": "Whenever request occurs, grant eventually becomes high.", "tempura": "always (req implies eventually grant)"}
+{"nl": "Eventually either busy or idle becomes true.", "tempura": "eventually (busy or idle)"}
+{"nl": "Busy is low whenever grant is high.", "tempura": "always (grant implies not busy)"}
+{"nl": "The next state becomes idle.", "tempura": "next state = idle"}
+{"nl": "Grant never coincides with idle.", "tempura": "always not(grant and idle)"}
+{"nl": "reset stays low forever.", "tempura": "always not reset"}
+{"nl": "Generate output from A and B combined with C", "tempura": "out = (a and b) or c"}
+{"nl": "Assert error if request is high and grant is low", "tempura": "error = req and not grant"}
+{"nl": "Whenever reset goes high, eventually grant becomes high.", "tempura": "always (reset implies eventually grant)"}
+{"nl": "Idle and busy are mutually exclusive at all times.", "tempura": "always not(idle and busy)"}
+{"nl": "Output is high only when all inputs are low.", "tempura": "out = not (a or b)"}
+{"nl": "Whenever grant is asserted, error always remains low.", "tempura": "always (grant implies not error)"}
+{"nl": "Whenever busy is high, error is low.", "tempura": "always (busy implies not error)"}
+{"nl": "Busy never appears together with grant.", "tempura": "always not(busy and grant)"}
+{"nl": "Output should be true when both inputs are false", "tempura": "out = not (a or b)"}
+{"nl": "Whenever reset is asserted, idle becomes active in the next cycle.", "tempura": "always (reset implies next idle)"}
+{"nl": "Output is high when A equals B.", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Error eventually clears whenever reset is active.", "tempura": "always (reset implies eventually not error)"}
+{"nl": "Reset is always eventually low.", "tempura": "always (eventually not reset)"}
+{"nl": "Busy is always low whenever grant is high.", "tempura": "always (grant implies not busy)"}
+{"nl": "Invert signal A", "tempura": "out = not a"}
+{"nl": "Output is high when either A or B is high", "tempura": "out = a or b"}
+{"nl": "Whenever busy is high, error eventually becomes high.", "tempura": "always (busy implies eventually error)"}
+{"nl": "The system will eventually reach the busy state.", "tempura": "eventually busy"}
+{"nl": "Generate output using A and B", "tempura": "out = a and b"}
+{"nl": "The next state becomes busy when a request arrives", "tempura": "next state = req"}
+{"nl": "Every request is followed by a grant.", "tempura": "always (req implies grant)"}
+{"nl": "Whenever grant is inactive, request eventually becomes active.", "tempura": "always (not grant implies eventually req)"}
+{"nl": "Generate an error signal for ungranted requests", "tempura": "error = req and not grant"}
+{"nl": "Assert the output only if neither A nor B is active", "tempura": "out = not (a or b)"}
+{"nl": "Done should eventually become true", "tempura": "eventually done"}
+{"nl": "Output is high only when A and B are high", "tempura": "out = a and b"}
+{"nl": "Generate NOR of A and B.", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Set the output whenever A and B are identical", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "Both a and b hold eventually.", "tempura": "eventually a and eventually b"}
+{"nl": "Busy eventually becomes inactive whenever shutdown is asserted.", "tempura": "always (shutdown implies eventually not busy)"}
+{"nl": "Output is the exclusive OR of A and B.", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Next cycle request is low.", "tempura": "next not req"}
+{"nl": "It is always the case that if busy is high then grant is low.", "tempura": "always (busy implies not grant)"}
+{"nl": "Eventually a and b hold.", "tempura": "eventually (a and b)"}
+{"nl": "Compute A and B", "tempura": "out = a and b"}
+{"nl": "Grant becomes high in the next cycle.", "tempura": "next grant"}
+{"nl": "Output is true when both inputs are equal.", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "always it's either reset or normal operation", "tempura": "always (reset or normal)"}
+{"nl": "Busy will eventually become inactive.", "tempura": "eventually not busy"}
+{"nl": "Enter busy state in the next cycle", "tempura": "next state = busy"}
+{"nl": "Reset and enable should never overlap.", "tempura": "always not(reset and enable)"}
+{"nl": "Output is high when exactly one input is high.", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Busy and reset remain mutually exclusive forever.", "tempura": "always not(busy and reset)"}
+{"nl": "Request is always low, and grant is always low.", "tempura": "always (not req) and always (not grant)"}
+{"nl": "Output equals the inverse of A.", "tempura": "out = not a"}
+{"nl": "a holds always and whenever b holds, c does not hold.", "tempura": "always a and always (b implies not c)"}
+{"nl":"Output is A or both B and C.","tempura":"out = a or (b and c)"}
+{"nl":"Output is true when A is true, or when B and C are both true.","tempura":"out = a or (b and c)"}
+{"nl":"Assert the output if A is active or if B and C are simultaneously active.","tempura":"out = a or (b and c)"}
+{"nl":"Output equals A or the conjunction of B and C.","tempura":"out = a or (b and c)"}
+{"nl":"Generate the output from A, or from B together with C.","tempura":"out = a or (b and c)"}
+{"nl":"The output is high if A is high, or if both B and C are high.","tempura":"out = a or (b and c)"}
+{"nl":"Output becomes true whenever A is asserted or B and C are asserted together.","tempura":"out = a or (b and c)"}
+{"nl":"Produce a high output for A or for the combination of B and C.","tempura":"out = a or (b and c)"}
+{"nl":"Output should be enabled by A, or by both B and C.","tempura":"out = a or (b and c)"}
+{"nl":"A alone activates the output, otherwise both B and C must be active.","tempura":"out = a or (b and c)"}
+{"nl":"Output is true when A and B are both true or C is true.","tempura":"out = (a and b) or c"}
+{"nl":"Generate output from A and B together, or from C.","tempura":"out = (a and b) or c"}
+{"nl":"Output equals the conjunction of A and B, or C.","tempura":"out = (a and b) or c"}
+{"nl":"Assert output if both A and B are active, or if C is active.","tempura":"out = (a and b) or c"}
+{"nl":"Output becomes high whenever A and B are high together, or C is high.","tempura":"out = (a and b) or c"}
+{"nl":"The output is enabled by both A and B, or alternatively by C.","tempura":"out = (a and b) or c"}
+{"nl":"Produce a high output if A and B are simultaneously true or C is true.","tempura":"out = (a and b) or c"}
+{"nl":"Output should be asserted by A and B together, or by C alone.","tempura":"out = (a and b) or c"}
+{"nl":"Either A and B together or C should activate the output.","tempura":"out = (a and b) or c"}
+{"nl":"Output is driven by the pair A and B or by signal C.","tempura":"out = (a and b) or c"}
+{"nl":"Output is true when A is true and either B or C is true.","tempura":"out = a and (b or c)"}
+{"nl":"Assert the output if A is active together with either B or C.","tempura":"out = a and (b or c)"}
+{"nl":"Output equals A and the disjunction of B and C.","tempura":"out = a and (b or c)"}
+{"nl":"Generate output from A combined with either B or C.","tempura":"out = a and (b or c)"}
+{"nl":"The output is high when A is high and one of B or C is high.","tempura":"out = a and (b or c)"}
+{"nl":"Output becomes true whenever A and either B or C are asserted.","tempura":"out = a and (b or c)"}
+{"nl":"Produce a high output if A is active along with B or C.","tempura":"out = a and (b or c)"}
+{"nl":"Output requires A together with either B or C.","tempura":"out = a and (b or c)"}
+{"nl":"A must be active and either B or C must also be active.","tempura":"out = a and (b or c)"}
+{"nl":"Output is true when either A or B is true and C is true.","tempura":"out = (a or b) and c"}
+{"nl":"Generate output from either A or B together with C.","tempura":"out = (a or b) and c"}
+{"nl":"Output equals the disjunction of A and B combined with C.","tempura":"out = (a or b) and c"}
+{"nl":"Assert output if C is active and either A or B is active.","tempura":"out = (a or b) and c"}
+{"nl":"Output becomes high whenever C is high and either A or B is high.","tempura":"out = (a or b) and c"}
+{"nl":"The output requires C together with one of A or B.","tempura":"out = (a or b) and c"}
+{"nl":"Produce a high output if either A or B is true while C is true.","tempura":"out = (a or b) and c"}
+{"nl":"Output should be enabled by C and by either A or B.","tempura":"out = (a or b) and c"}
+{"nl":"Either A or B together with C activates the output.","tempura":"out = (a or b) and c"}
+{"nl":"C must be active, and at least one of A or B must also be active.","tempura":"out = (a or b) and c"}
+{"nl":"Generate a high output when exactly one input is active.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"The output is true if A and B differ.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Assert the output whenever only one of A or B is high.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Output is enabled when A and B have different values.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Produce a high output if one input is high and the other is low.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Output should be true when the two inputs are unequal.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Exactly one of the two inputs should activate the output.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Generate output when either A alone or B alone is active.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"The output becomes high only when one input differs from the other.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Output is asserted whenever A and B are not equal.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Generate a high output when both inputs are equal.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"The output is true whenever A and B have the same value.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Assert the output if both inputs match.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Output is enabled when A and B are identical.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Produce a high output whenever both inputs are simultaneously high or simultaneously low.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Output should be true if the two inputs are equal.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"The output becomes active when A and B agree.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Generate output when both inputs share the same logic level.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Output is asserted whenever neither input differs from the other.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Enable the output if both inputs are either high together or low together.","tempura":"out = (a and b) or (not a and not b)"}
+{"nl":"Generate a high output only when neither input is active.","tempura":"out = not (a or b)"}
+{"nl":"The output is true when both A and B are low.","tempura":"out = not (a or b)"}
+{"nl":"Assert the output if neither A nor B is high.","tempura":"out = not (a or b)"}
+{"nl":"Output is enabled only when no input is asserted.","tempura":"out = not (a or b)"}
+{"nl":"Produce a high output if A and B are both inactive.","tempura":"out = not (a or b)"}
+{"nl":"Output should remain true whenever both inputs are false.","tempura":"out = not (a or b)"}
+{"nl":"Generate output when A and B are simultaneously low.","tempura":"out = not (a or b)"}
+{"nl":"The output becomes active only if neither input is true.","tempura":"out = not (a or b)"}
+{"nl":"Enable the output when no input signal is present.","tempura":"out = not (a or b)"}
+{"nl":"Output is asserted only when both inputs are deasserted.","tempura":"out = not (a or b)"}
+{"nl":"Busy becomes equal to request in the next cycle.","tempura":"next busy = req"}
+{"nl":"Grant takes the value of request in the next clock cycle.","tempura":"next grant = req"}
+{"nl":"Ready follows enable in the next cycle.","tempura":"next ready = enable"}
+{"nl":"Error is updated to busy in the next cycle.","tempura":"next error = busy"}
+{"nl":"Idle becomes reset in the next state.","tempura":"next idle = reset"}
+{"nl":"Grant becomes the conjunction of request and enable in the next cycle.","tempura":"next grant = req and enable"}
+{"nl":"Busy becomes request or enable in the next cycle.","tempura":"next busy = req or enable"}
+{"nl":"Ready becomes the inverse of busy in the next cycle.","tempura":"next ready = not busy"}
+{"nl":"Error becomes request and not grant in the next cycle.","tempura":"next error = req and not grant"}
+{"nl":"Valid becomes enable or reset in the next state.","tempura":"next valid = enable or reset"}
+{"nl":"Busy follows request one step later.","tempura":"next busy = req"}
+{"nl":"Grant is updated from request at the next clock edge.","tempura":"next grant = req"}
+{"nl":"Ready becomes active in the following cycle.","tempura":"next ready"}
+{"nl":"Error will be asserted in the next state.","tempura":"next error"}
+{"nl":"Request becomes active in the next cycle.","tempura":"next req"}
+{"nl":"Request eventually becomes active.","tempura":"eventually req"}
+{"nl":"Grant is asserted one clock cycle later.","tempura":"next grant"}
+{"nl":"Grant is asserted at some point in the future.","tempura":"eventually grant"}
+{"nl":"Busy is updated in the next state.","tempura":"next busy"}
+{"nl":"Busy eventually becomes true.","tempura":"eventually busy"}
+{"nl":"Idle changes in the following cycle.","tempura":"next idle"}
+{"nl":"Idle will eventually become active.","tempura":"eventually idle"}
+{"nl":"Error appears one step later.","tempura":"next error"}
+{"nl":"An error eventually occurs.","tempura":"eventually error"}
+{"nl":"Ready is enabled during the next cycle.","tempura":"next ready"}
+{"nl":"Ready is eventually enabled.","tempura":"eventually ready"}
+{"nl":"Valid becomes true in the next state.","tempura":"next valid"}
+{"nl":"Valid eventually becomes true.","tempura":"eventually valid"}
+{"nl":"Done is asserted immediately in the following cycle.","tempura":"next done"}
+{"nl":"Done is asserted at a later time.","tempura":"eventually done"}
+{"nl":"Busy follows request one cycle later.","tempura":"next busy = req"}
+{"nl":"Busy eventually follows request.","tempura":"eventually busy"}
+{"nl":"Grant follows request in the next cycle.","tempura":"next grant = req"}
+{"nl":"Grant eventually follows request.","tempura":"eventually grant"}
+{"nl":"Reset becomes active in the next clock cycle.","tempura":"next reset"}
+{"nl":"Reset eventually becomes active.","tempura":"eventually reset"}
+{"nl":"Enable is sampled in the next state.","tempura":"next enable"}
+{"nl":"Enable becomes active eventually.","tempura":"eventually enable"}
+{"nl":"Ack is asserted one cycle later.","tempura":"next ack"}
+{"nl":"Ack is eventually asserted.","tempura":"eventually ack"}
+{"nl":"Start becomes active in the next cycle.","tempura":"next start"}
+{"nl":"Start eventually becomes active.","tempura":"eventually start"}
+{"nl":"Request is propagated during the next cycle.","tempura":"next req"}
+{"nl":"Request is guaranteed to occur eventually.","tempura":"eventually req"}
+{"nl":"Output is asserted only when both inputs are low.","tempura":"out = not (a or b)"}
+{"nl":"Neither A nor B should activate the output.","tempura":"out = not (a or b)"}
+{"nl":"Output is high when neither signal is asserted.","tempura":"out = not (a or b)"}
+{"nl":"The output is true only if A and B are both inactive.","tempura":"out = not (a or b)"}
+{"nl":"Output remains active while both inputs stay low.","tempura":"out = not (a or b)"}
+{"nl":"Produce a high output only when no input is high.","tempura":"out = not (a or b)"}
+{"nl":"The output becomes active when neither input is true.","tempura":"out = not (a or b)"}
+{"nl":"Output should remain low whenever either input is active.","tempura":"out = not (a or b)"}
+{"nl":"A high output requires both inputs to be false.","tempura":"out = not (a or b)"}
+{"nl":"Output is enabled only if no input signal is asserted.","tempura":"out = not (a or b)"}
+{"nl":"Output is true unless both A and B are active.","tempura":"out = not (a and b)"}
+{"nl":"The output is high whenever A and B are not simultaneously true.","tempura":"out = not (a and b)"}
+{"nl":"Output stays asserted except when both inputs are high.","tempura":"out = not (a and b)"}
+{"nl":"Deactivate the output only if both inputs are active.","tempura":"out = not (a and b)"}
+{"nl":"Output becomes low only when A and B are asserted together.","tempura":"out = not (a and b)"}
+{"nl":"Keep the output high unless both inputs are simultaneously active.","tempura":"out = not (a and b)"}
+{"nl":"Output is enabled whenever at least one input is low.","tempura":"out = not (a and b)"}
+{"nl":"The output is false only when both signals are true.","tempura":"out = not (a and b)"}
+{"nl":"Assert the output except when A and B are both high.","tempura":"out = not (a and b)"}
+{"nl":"Output is active unless both inputs evaluate to true.","tempura":"out = not (a and b)"}
+{"nl":"Output is active if only one signal is asserted.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"The output becomes true whenever exactly one input is true.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Enable the output when A differs from B.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"The output is high if one input is high and the other is low.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Output is asserted whenever the inputs are different.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Produce a high output if the two inputs are unequal.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Only one active input should generate the output.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Output is enabled if exactly one of A or B is active.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"The output is true whenever A and B have opposite values.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Activate the output when the two inputs do not match.","tempura":"out = (a and not b) or (not a and b)"}
+{"nl":"Busy eventually becomes inactive.","tempura":"eventually not busy"}
+{"nl":"Grant eventually becomes inactive.","tempura":"eventually not grant"}
+{"nl":"Request eventually becomes low.","tempura":"eventually not req"}
+{"nl":"Idle eventually becomes false.","tempura":"eventually not idle"}
+{"nl":"Busy eventually becomes active.","tempura":"eventually busy"}
+{"nl":"Grant eventually becomes active.","tempura":"eventually grant"}
+{"nl":"Request eventually becomes high.","tempura":"eventually req"}
+{"nl":"Idle eventually becomes true.","tempura":"eventually idle"}
+{"nl":"Busy becomes active in the next cycle.","tempura":"next busy"}
+{"nl":"Grant is asserted in the next state.","tempura":"next grant"}
+{"nl":"Error is raised one cycle later.","tempura":"next error"}
+{"nl":"An error is eventually raised.","tempura":"eventually error"}

@@ -1,0 +1,29 @@
+{"nl": "Idle remains low whenever busy is active.", "tempura": "always (busy implies not idle)"}
+{"nl": "Grant eventually becomes inactive whenever reset is asserted.", "tempura": "always (reset implies eventually not grant)"}
+{"nl": "Output remains true only when no input is asserted", "tempura": "out = not (a or b)"}
+{"nl": "Request can only be high if reset was low in the previous step.", "tempura": "always (next req implies not reset)"}
+{"nl": "The output is high when A and B have opposite values", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Request is always followed by a grant, and busy remains low.", "tempura": "always (req implies grant) and always not busy"}
+{"nl": "Request is never high.", "tempura": "always not req"}
+{"nl": "Whenever grant is high, busy is low.", "tempura": "always (grant implies not busy)"}
+{"nl": "Raise an error whenever request is active but grant is inactive", "tempura": "error = req and not grant"}
+{"nl": "Busy eventually follows reset.", "tempura": "eventually busy"}
+{"nl": "Grant and reset cannot both be active.", "tempura": "always not(grant and reset)"}
+{"nl": "Assert the output unless both inputs are active", "tempura": "out = not (a and b)"}
+{"nl": "Assert output when both A and B are high", "tempura": "out = a and b"}
+{"nl": "Whenever grant is asserted, busy must be low.", "tempura": "always (grant implies not busy)"}
+{"nl": "Error and idle are never high together.", "tempura": "always not(error and idle)"}
+{"nl": "Sooner or later, grant becomes active.", "tempura": "eventually grant"}
+{"nl": "Request always implies grant", "tempura": "always (req implies grant)"}
+{"nl": "Request and grant are never active simultaneously.", "tempura": "always not(req and grant)"}
+{"nl": "Busy must always be low", "tempura": "always not busy"}
+{"nl": "Reset eventually becomes inactive, and request is eventually asserted.", "tempura": "eventually not reset and eventually req"}
+{"nl": "Output should be true when A and B differ", "tempura": "out = (a and not b) or (not a and b)"}
+{"nl": "Error never overlaps with grant.", "tempura": "always not(error and grant)"}
+{"nl": "Assert the output when both inputs match", "tempura": "out = (a and b) or (not a and not b)"}
+{"nl": "If reset is active, busy becomes inactive in the next cycle.", "tempura": "always (reset implies next not busy)"}
+{"nl": "Error is stored for the next cycle", "tempura": "next error = error"}
+{"nl": "A and B are never true at the same time.", "tempura": "always not(a and b)"}
+{"nl": "Error and busy never occur together, while ready eventually becomes true.", "tempura": "always not(error and busy) and eventually ready"}
+{"nl": "Busy should always remain low", "tempura": "always not busy"}
+{"nl": "Whenever busy is true, idle becomes active eventually.", "tempura": "always (busy implies eventually idle)"}
